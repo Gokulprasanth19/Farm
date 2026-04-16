@@ -64,7 +64,7 @@ image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c",
                 <p className="news-date">📅 {article.date}</p>
                 <h3>{article.title}</h3>
                 <p className="news-description">{article.description}</p>
-                <a href="#" className="read-more-link">
+                <a href="#news" className="read-more-link">
                   Read More →
                 </a>
               </div>
