@@ -131,13 +131,13 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 15px 40px;
-  background: rgba(9, 39, 28, 0.3);
+  // background: rgba(9, 39, 28, 0.3);
   color: #ffffff;
   box-shadow: none;
   backdrop-filter: blur(10px);
   z-index: 1000;
   transition: all 0.4s ease;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  // border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .navbar.scrolled {
@@ -2541,5 +2541,124 @@ body {
 
   .links.active {
     display: flex;
+  }
+}
+@media (max-width: 992px) {
+
+  .who-we-are-container {
+    grid-template-columns: 1fr;   /* 🔥 stack */
+    gap: 40px;
+  }
+
+  .who-we-are-left {
+    order: 1;
+    text-align: center;
+  }
+
+  .who-we-are-right {
+    order: 2;
+    text-align: center;
+  }
+
+  /* IMAGE FIX */
+  .image-stack {
+    display: flex;
+    justify-content: center;
+    position: relative;
+  }
+
+  .main-image {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 20px;
+  }
+
+  .secondary-image {
+    position: absolute;
+    bottom: -20px;
+    right: 10%;
+    width: 120px;
+    border-radius: 15px;
+  }
+
+  /* TEXT */
+  .who-we-are-right h2 {
+    font-size: 1.8rem;
+  }
+
+  .description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  /* FEATURES */
+  .features-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .feature-item {
+    justify-content: center;
+  }
+
+  /* BUTTONS */
+  .button-group {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .button-group button {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+
+  .menu-toggle {
+    display: block;
+    font-size: 26px;
+    cursor: pointer;
+  }
+
+  .btn-involved {
+    display: none;
+  }
+
+  /* 🔥 MENU BASE */
+  .links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    padding: 0; /* start hidden */
+
+    max-height: 0;            /* 🔥 hide */
+    overflow: hidden;
+
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+
+  /* 🔥 ACTIVE (SLIDE DOWN) */
+  .links.active {
+    max-height: 400px;       /* enough height */
+    padding: 20px 0;
+  }
+
+  /* LINKS STYLE */
+  .links a {
+    color: #0f172a;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
   }
 }

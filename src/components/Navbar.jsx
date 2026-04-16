@@ -39,13 +39,13 @@ const [menuOpen, setMenuOpen] = useState(false);
       ☰
     </div>
 
-    <div className={`links ${menuOpen ? "active" : ""}`}>
-      {navLinks.map((link) => (
-        <a key={link.label} href={link.href}>
-          {link.label}
-        </a>
-      ))}
-    </div>
+  <div className={`links ${menuOpen ? "active" : ""}`}>
+  {navLinks.map((link) => (
+    <a key={link.label} href={link.href} onClick={() => setMenuOpen(false)}>
+      {link.label}
+    </a>
+  ))}
+</div>
 
     <button className="btn-involved">Get Involved</button>
   </div>

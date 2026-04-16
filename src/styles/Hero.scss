@@ -151,7 +151,7 @@ p {
   }
 }
 .hero::after {
-  content: "Scroll ↓";
+  // content: "Scroll ↓";
   position: absolute;
   bottom: 20px;
   font-size: 12px;
@@ -169,7 +169,7 @@ p {
   overflow: hidden;
 
   &::after {
-    content: "Scroll ↓";
+    // content: "Scroll ↓";
     position: absolute;
     bottom: 24px;
     left: 50%;
@@ -391,5 +391,70 @@ p {
 
   .hero .stats h3 {
     font-size: 1.65rem;
+  }
+}
+@media (max-width: 768px) {
+
+  .hero {
+    height: auto;
+    padding: 80px 0;
+  }
+
+  /* 🔥 FIX LEFT ALIGN ISSUE */
+  .hero .hero-content {
+    margin-left: 0;          /* REMOVE LEFT SHIFT */
+    padding: 100px 20px 40px;
+    align-items: center;     /* CENTER IN MOBILE */
+    text-align: center;
+  }
+
+  /* 🔥 HEADING SIZE FIX */
+  .hero .hero-title {
+    font-size: clamp(2rem, 8vw, 2.8rem);
+    line-height: 1.2;
+  }
+
+  /* TEXT */
+  .hero .hero-copy {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+  }
+
+  /* BUTTONS STACK */
+  .hero .buttons {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .hero .buttons button {
+    width: 100%;
+    min-width: unset;
+  }
+
+  /* STATS CLEAN GRID */
+  .hero .stats {
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .hero .stats div {
+    text-align: center;
+  }
+
+  .hero .stats h3 {
+    font-size: 1.4rem;
+  }
+
+  .hero .stats span {
+    font-size: 0.85rem;
+  }
+
+  /* BADGE */
+  .hero .badge {
+    font-size: 0.75rem;
+    padding: 6px 12px;
   }
 }

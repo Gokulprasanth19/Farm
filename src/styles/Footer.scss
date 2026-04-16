@@ -1,13 +1,18 @@
 .footer {
-  background: #020617;   /* DARK */
-  color: #cbd5f5;
+  background: linear-gradient(135deg, #ecfdf5, #f0fdf4);
+  backdrop-filter: blur(12px);
+  color: #0f172a;
   padding: 80px 20px 30px;
 }
-
 /* CONTAINER */
 .footer-content {
   max-width: 1200px;
   margin: auto;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 40px;
+  border: 1px solid rgba(34, 197, 94, 0.2);
 }
 
 /* MAIN GRID */
@@ -78,7 +83,7 @@
 .footer-section a {
   display: inline-block;
   margin-bottom: 8px;
-  color: #94a3b8;
+  // color: #94a3b8;
   text-decoration: none;
   position: relative;
   transition: 0.3s;
@@ -130,5 +135,91 @@
     &:hover {
       color: white;
     }
+  }
+}
+.footer-brand .logo {
+  color: #0f172a;
+}
+
+.footer-brand .logo span {
+  color: #22c55e;
+}
+
+.brand-description {
+  color: #475569;
+}
+.social-links a {
+  background: #dcfce7;
+  color: #16a34a;
+
+  &:hover {
+    background: #22c55e;
+    color: white;
+  }
+}
+.footer-section a {
+  color: #475569;
+
+  &:hover {
+    color: #22c55e;
+  }
+
+  &::after {
+    background: #22c55e;
+  }
+}
+@media (max-width: 768px) {
+
+  .footer-content {
+    padding: 25px;
+  }
+
+  /* STACK LAYOUT */
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  /* LINKS GRID → 2 columns */
+  .footer-links-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  /* BRAND CENTER */
+  .footer-brand {
+    text-align: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  /* BOTTOM */
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .footer-policies {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+.footer-content::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  // background: radial-gradient(circle at top left, #bbf7d0, transparent);
+  opacity: 0.3;
+  border-radius: 20px;
+}
+.footer-section a {
+  color: #64748b;
+
+  &:hover {
+    color: #22c55e;
   }
 }
