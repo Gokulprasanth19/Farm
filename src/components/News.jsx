@@ -45,7 +45,7 @@ image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c",
     <h2>News & Announcements</h2>
   </div>
 
-  <a href="#" className="view-all-link">
+  <a href="#news" className="view-all-link">
     View All News →
   </a>
 </div>

@@ -53,10 +53,10 @@ const Footer = () => {
   </p>
 
   <div className="social-links">
-    <a href="#">𝕏</a>
-    <a href="#">f</a>
+    <a href="/#">𝕏</a>
+    <a href="/#">f</a>
     {/* <a href="#">📷</a> */}
-    <a href="#">in</a>
+    <a href="/#">in</a>
   </div>
 </div>
             <div className="certifications">
@@ -74,7 +74,7 @@ const Footer = () => {
                 <ul>
                   {section.links.map((link, j) => (
                     <li key={j}>
-                      <a href="#">{link}</a>
+                      <a href={`#${link.toLowerCase().replace(/\s+/g, "-")}`}>{link}</a>
                     </li>
                   ))}
                 </ul>
@@ -89,9 +89,9 @@ const Footer = () => {
             © 2026 AgroLink NGO. All rights reserved.
           </p>
           <div className="footer-policies">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Use</a>
-            <a href="#">Cookie Policy</a>
+            <a href="/#">Privacy Policy</a>
+            <a href="/#">Terms of Use</a>
+            <a href="/#">Cookie Policy</a>
           </div>
         </div>
       </div>
