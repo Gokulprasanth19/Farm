@@ -1,0 +1,169 @@
+.process {
+  padding: 100px 20px;
+  background: #f8fafc;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+/* HEADER */
+.header {
+  margin-bottom: 60px;
+
+  .label {
+    color: #16a34a;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 600;
+  }
+
+  h2 {
+    font-size: 2.5rem;
+    margin: 10px 0;
+  }
+
+  p {
+    color: #64748b;
+  }
+}
+
+/* TIMELINE */
+.timeline {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-bottom: 60px;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 25px;
+    left: 5%;
+    width: 90%;
+    height: 2px;
+    background: #cbd5e1;
+    z-index: 0;
+  }
+}
+
+/* STEP */
+.step {
+  width: 220px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+
+  h3 {
+    margin-top: 15px;
+    font-size: 1.1rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: #64748b;
+  }
+}
+
+/* ICON BOX */
+.icon-box {
+  width: 50px;
+  height: 50px;
+  margin: auto;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+
+  svg {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* NUMBER BADGE */
+.step-number {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  width: 22px;
+  height: 22px;
+  font-size: 12px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* COLORS */
+.green {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.cyan {
+  background: #cffafe;
+  color: #0891b2;
+}
+
+.orange {
+  background: #ffedd5;
+  color: #ea580c;
+}
+
+.blue {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+/* CTA */
+.cta {
+  background: #047857;
+  color: white;
+  padding: 25px 30px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  button {
+    background: white;
+    color: #047857;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+}
+/* ICON FLOAT EFFECT */
+.icon-box {
+  transition: 0.3s ease;
+
+  &:hover {
+    transform: scale(1.1) rotate(3deg);
+  }
+}
+
+/* SMOOTH TEXT */
+.step h3 {
+  transition: 0.3s;
+}
+
+.step:hover h3 {
+  color: #16a34a;
+}
+
+/* CTA BUTTON PREMIUM */
+.cta button {
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: #ecfdf5;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  }
+}
